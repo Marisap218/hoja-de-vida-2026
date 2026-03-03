@@ -9,13 +9,13 @@ public class DatosHojaVida {
     private String nombre = "Maria Isabel Velasco";
     private String titulo = "Estudiante de Estructura de Datos";
     private String ciudad = "Popayán, Colombia";
-    private String telefono = "+57 XXX XXX XXXX";
+    private String telefono = "+57 301 444 2628";
     private String email = "m.velasco@unimayor.edu.co";
     private String github = "github.com/tu-usuario";
     private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación", "Estructura de Datos"};
     private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
     private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
-    private String perfil = "Escribe aquí 2-3 oraciones sobre ti, tus intereses y objetivos profesionales.";
+    private String perfil = "Estudiante de desarrollo de software con pasión por la programación y el aprendizaje continuo. Busco oportunidades para aplicar mis habilidades técnicas y blandas en proyectos desafiantes.";
     private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
     private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
     private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de Software"};
